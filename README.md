@@ -6,7 +6,7 @@ Bhishma Pratap Singh Parihar (73195) and Kardelen Su Kurt (72564).
 ## Materials
 - Editable PowerPoint with the complete spoken script: [React Fundamentals](React_Fundamentals_73195_72564.pptx)
 - Course GitHub repository: https://github.com/vistula-team-project-73195/73195-react-fundamentals-b07
-- YouTube recording: **add the shared recording URL after uploading**
+- YouTube recording: https://youtu.be/vQ4tF3KWGGA
 - Direct PowerPoint URL for Platon: https://github.com/vistula-team-project-73195/73195-react-fundamentals-b07/blob/main/React_Fundamentals_73195_72564.pptx
 
 ## Individual contributions
