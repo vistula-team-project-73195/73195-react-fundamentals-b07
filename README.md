@@ -9,6 +9,9 @@ Bhishma Pratap Singh Parihar (73195) and Kardelen Su Kurt (72564).
 - YouTube recording: https://youtu.be/vQ4tF3KWGGA
 - Direct PowerPoint URL for Platon: https://github.com/vistula-team-project-73195/73195-react-fundamentals-b07/blob/main/React_Fundamentals_73195_72564.pptx
 
+## Companion code
+[Run the React task board](demo/README.md) to create a task, change its completion status, filter the list and reload its detail page. The local demo uses a React frontend and a Python/SQLite API.
+
 ## Individual contributions
 - **Bhishma Pratap Singh Parihar (73195)** — I prepared the task-manager examples for components, props, and state updates, and organized the presentation materials in GitHub.
 - **Kardelen Su Kurt (72564)** — I prepared the examples for forms, routing, and fetching tasks, including how the interface handles loading and errors.

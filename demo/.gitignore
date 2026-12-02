@@ -1,0 +1,4 @@
+node_modules/
+dist/
+tasks.sqlite3*
+__pycache__/

@@ -1,0 +1,8 @@
+:root {font: 18px/1.5 system-ui, sans-serif; color: #172f42; background: #f5f8fa;}
+main {max-width: 42rem; margin: 4rem auto; padding: 1.5rem;}
+form,li {background:white; padding:1rem; border:1px solid #c8d8dc; border-radius:.5rem; margin-bottom:1rem;}
+form label {display:block; font-weight:600;}
+button,input,select {font:inherit; padding:.35rem .6rem;}
+button {margin:.3rem; cursor:pointer;}
+a {color:#005d72;}
+ul {list-style:none;padding:0;}

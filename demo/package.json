@@ -1,0 +1,15 @@
+{
+  "name": "react-fundamentals-task-board",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7",
+    "vite": "^7.3.8"
+  }
+}
